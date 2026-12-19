@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 440" width="900" height="440" role="img" aria-label="Python topic progress chart">
+  <!--
+    HOW TO UPDATE
+    Each row has a fill rect. Its width goes up to 420 (full bar = target).
+    Change two things in the row:
+      1. the number in <animate ... to="0">  ->  done / target * 420   (3 of 10 = 126)
+      2. the count text, e.g. "0 / 10"
+    The target per topic is 10 programs. Change it if you like.
+  -->
+  <defs>
+    <filter id="wobble" x="-5%" y="-5%" width="110%" height="110%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.03" numOctaves="2" seed="13" result="n"/>
+      <feDisplacementMap in="SourceGraphic" in2="n" scale="3"/>
+    </filter>
+  </defs>
+  <style>
+    .hand { font-family: "Segoe Print", "Bradley Hand", "Comic Sans MS", "Chalkboard SE", cursive; fill: #2b2b2b; }
+    .track { fill: none; stroke: #2b2b2b; stroke-width: 2.5; }
+    .fill { fill: #2a9d8f; }
+  </style>
+
+  <rect width="900" height="440" fill="#f6f1e4"/>
+  <rect x="8" y="8" width="884" height="424" rx="10" fill="none" stroke="#2b2b2b" stroke-width="2.5" filter="url(#wobble)"/>
+
+  <g filter="url(#wobble)">
+    <text class="hand" x="40" y="62" font-size="32" font-weight="700">Topic progress</text>
+    <path d="M40 74 C 130 68, 220 78, 300 70" stroke="#f4c542" stroke-width="8" fill="none" stroke-linecap="round" opacity="0.9"/>
+
+    <g>
+      <text class="hand" x="40" y="128" font-size="21">Basics and syntax</text>
+      <rect class="track" x="330" y="108" width="420" height="26" rx="5"/>
+      <rect class="fill" x="330" y="108" width="0" height="26" rx="5"><animate attributeName="width" from="0" to="0" dur="1.4s" fill="freeze"/></rect>
+      <text class="hand" x="775" y="128" font-size="20">0 / 10</text>
+    </g>
+    <g>
+      <text class="hand" x="40" y="172" font-size="21">Data structures</text>
+      <rect class="track" x="330" y="152" width="420" height="26" rx="5"/>
+      <rect class="fill" x="330" y="152" width="0" height="26" rx="5"><animate attributeName="width" from="0" to="0" dur="1.4s" fill="freeze"/></rect>
+      <text class="hand" x="775" y="172" font-size="20">0 / 10</text>
+    </g>
+    <g>
+      <text class="hand" x="40" y="216" font-size="21">Functions</text>
+      <rect class="track" x="330" y="196" width="420" height="26" rx="5"/>
+      <rect class="fill" x="330" y="196" width="0" height="26" rx="5"><animate attributeName="width" from="0" to="0" dur="1.4s" fill="freeze"/></rect>
+      <text class="hand" x="775" y="216" font-size="20">0 / 10</text>
+    </g>
+    <g>
+      <text class="hand" x="40" y="260" font-size="21">OOP</text>
+      <rect class="track" x="330" y="240" width="420" height="26" rx="5"/>
+      <rect class="fill" x="330" y="240" width="0" height="26" rx="5"><animate attributeName="width" from="0" to="0" dur="1.4s" fill="freeze"/></rect>
+      <text class="hand" x="775" y="260" font-size="20">0 / 10</text>
+    </g>
+    <g>
+      <text class="hand" x="40" y="304" font-size="21">Modules and files</text>
+      <rect class="track" x="330" y="284" width="420" height="26" rx="5"/>
+      <rect class="fill" x="330" y="284" width="0" height="26" rx="5"><animate attributeName="width" from="0" to="0" dur="1.4s" fill="freeze"/></rect>
+      <text class="hand" x="775" y="304" font-size="20">0 / 10</text>
+    </g>
+    <g>
+      <text class="hand" x="40" y="348" font-size="21">Libraries</text>
+      <rect class="track" x="330" y="328" width="420" height="26" rx="5"/>
+      <rect class="fill" x="330" y="328" width="0" height="26" rx="5"><animate attributeName="width" from="0" to="0" dur="1.4s" fill="freeze"/></rect>
+      <text class="hand" x="775" y="348" font-size="20">0 / 10</text>
+    </g>
+    <g>
+      <text class="hand" x="40" y="392" font-size="21">Projects</text>
+      <rect class="track" x="330" y="372" width="420" height="26" rx="5"/>
+      <rect class="fill" x="330" y="372" width="0" height="26" rx="5"><animate attributeName="width" from="0" to="0" dur="1.4s" fill="freeze"/></rect>
+      <text class="hand" x="775" y="392" font-size="20">0 / 10</text>
+    </g>
+
+    <g>
+      <animateTransform attributeName="transform" type="translate" values="0 0; 10 0; 0 0" dur="1.2s" repeatCount="indefinite"/>
+      <text class="hand" x="590" y="64" font-size="20" style="fill:#e4572e">start here</text>
+      <path d="M690 58 C 710 58, 724 72, 726 96 M716 88 L726 98 L736 88" stroke="#e4572e" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+  </g>
+</svg>

@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 360" width="900" height="360" role="img" aria-label="A list looked up by position and a dictionary looked up by key">
+  <defs>
+    <filter id="wobble" x="-5%" y="-5%" width="110%" height="110%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.025" numOctaves="2" seed="41" result="n"/>
+      <feDisplacementMap in="SourceGraphic" in2="n" scale="3"/>
+    </filter>
+  </defs>
+  <style>
+    .hand { font-family: "Segoe Print", "Bradley Hand", "Comic Sans MS", "Chalkboard SE", cursive; fill: #2b2b2b; }
+    .code { font-family: "Courier New", Consolas, monospace; fill: #2b2b2b; }
+    .cell { fill: none; stroke: #2b2b2b; stroke-width: 3; }
+  </style>
+
+  <rect width="900" height="360" fill="#f6f1e4"/>
+  <rect x="8" y="8" width="884" height="344" rx="10" fill="none" stroke="#2b2b2b" stroke-width="2.5" filter="url(#wobble)"/>
+
+  <g filter="url(#wobble)">
+    <text class="hand" x="40" y="54" font-size="30" font-weight="700">Lists use positions, dicts use keys</text>
+    <path d="M40 66 C 190 60, 380 72, 560 64" stroke="#f4c542" stroke-width="8" fill="none" stroke-linecap="round" opacity="0.9"/>
+    <path d="M460 96 L460 330" stroke="#2b2b2b" stroke-width="2" stroke-dasharray="3 9" stroke-linecap="round" fill="none"/>
+
+    <!-- LIST -->
+    <text class="code" x="40" y="104" font-size="17">fruits = ["apple", "mango", "kiwi"]</text>
+
+    <rect x="58" y="166" width="104" height="64" rx="6" fill="#f4c542" opacity="0.85">
+      <animateTransform attributeName="transform" type="translate" dur="6s" repeatCount="indefinite" calcMode="discrete"
+        values="0 0; 120 0; 240 0" keyTimes="0; 0.333; 0.666"/>
+    </rect>
+    <rect class="cell" x="60" y="168" width="100" height="60" rx="6"/>
+    <rect class="cell" x="180" y="168" width="100" height="60" rx="6"/>
+    <rect class="cell" x="300" y="168" width="100" height="60" rx="6"/>
+    <g class="hand" font-size="22" text-anchor="middle">
+      <text x="110" y="206">apple</text>
+      <text x="230" y="206">mango</text>
+      <text x="350" y="206">kiwi</text>
+    </g>
+    <g class="hand" font-size="18" text-anchor="middle" style="fill:#2a9d8f">
+      <text x="110" y="152">0</text>
+      <text x="230" y="152">1</text>
+      <text x="350" y="152">2</text>
+    </g>
+    <g class="hand" font-size="18" text-anchor="middle" style="fill:#e4572e">
+      <text x="110" y="256">-3</text>
+      <text x="230" y="256">-2</text>
+      <text x="350" y="256">-1</text>
+    </g>
+    <g class="code" font-size="22">
+      <text x="60" y="314" opacity="0">fruits[0]  gives  "apple"<animate attributeName="opacity" values="1;0;0" keyTimes="0;0.333;0.666" dur="6s" repeatCount="indefinite" calcMode="discrete"/></text>
+      <text x="60" y="314" opacity="0">fruits[1]  gives  "mango"<animate attributeName="opacity" values="0;1;0" keyTimes="0;0.333;0.666" dur="6s" repeatCount="indefinite" calcMode="discrete"/></text>
+      <text x="60" y="314" opacity="0">fruits[2]  gives  "kiwi"<animate attributeName="opacity" values="0;0;1" keyTimes="0;0.333;0.666" dur="6s" repeatCount="indefinite" calcMode="discrete"/></text>
+    </g>
+
+    <!-- DICT -->
+    <text class="code" x="500" y="104" font-size="17">d = {"name": "Sam", "age": 18}</text>
+
+    <rect x="498" y="146" width="104" height="58" rx="6" fill="#f4c542" opacity="0.85">
+      <animateTransform attributeName="transform" type="translate" dur="6s" repeatCount="indefinite" calcMode="discrete"
+        values="0 0; 0 74" keyTimes="0; 0.5"/>
+    </rect>
+    <rect class="cell" x="500" y="148" width="100" height="54" rx="6"/>
+    <rect class="cell" x="500" y="222" width="100" height="54" rx="6"/>
+    <rect class="cell" x="700" y="148" width="100" height="54" rx="6"/>
+    <rect class="cell" x="700" y="222" width="100" height="54" rx="6"/>
+    <path d="M610 175 L690 175 M680 168 L690 175 L680 182 M610 249 L690 249 M680 242 L690 249 L680 256" stroke="#2b2b2b" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+    <g class="hand" font-size="22" text-anchor="middle">
+      <text x="550" y="184" style="fill:#2a9d8f">"name"</text>
+      <text x="550" y="258" style="fill:#2a9d8f">"age"</text>
+      <text x="750" y="184">"Sam"</text>
+      <text x="750" y="258">18</text>
+    </g>
+    <g class="code" font-size="22">
+      <text x="500" y="314" opacity="0">d["name"]  gives  "Sam"<animate attributeName="opacity" values="1;0" keyTimes="0;0.5" dur="6s" repeatCount="indefinite" calcMode="discrete"/></text>
+      <text x="500" y="314" opacity="0">d["age"]  gives  18<animate attributeName="opacity" values="0;1" keyTimes="0;0.5" dur="6s" repeatCount="indefinite" calcMode="discrete"/></text>
+    </g>
+  </g>
+</svg>

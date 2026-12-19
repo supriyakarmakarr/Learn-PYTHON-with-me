@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 310" width="900" height="310" role="img" aria-label="A function takes the input 4 and returns 16">
+  <defs>
+    <filter id="wobble" x="-5%" y="-5%" width="110%" height="110%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.025" numOctaves="2" seed="51" result="n"/>
+      <feDisplacementMap in="SourceGraphic" in2="n" scale="3"/>
+    </filter>
+  </defs>
+  <style>
+    .hand { font-family: "Segoe Print", "Bradley Hand", "Comic Sans MS", "Chalkboard SE", cursive; fill: #2b2b2b; }
+    .code { font-family: "Courier New", Consolas, monospace; fill: #2b2b2b; }
+  </style>
+
+  <rect width="900" height="310" fill="#f6f1e4"/>
+  <rect x="8" y="8" width="884" height="294" rx="10" fill="none" stroke="#2b2b2b" stroke-width="2.5" filter="url(#wobble)"/>
+
+  <g filter="url(#wobble)">
+    <text class="hand" x="40" y="54" font-size="30" font-weight="700">A function takes something in and hands something back</text>
+    <path d="M40 66 C 220 60, 440 72, 640 64" stroke="#f4c542" stroke-width="8" fill="none" stroke-linecap="round" opacity="0.9"/>
+
+    <!-- arrows -->
+    <path d="M70 170 L320 170 M306 160 L320 170 L306 180" stroke="#2b2b2b" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M580 170 L830 170 M816 160 L830 170 L816 180" stroke="#2b2b2b" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+    <text class="hand" x="195" y="214" font-size="18" text-anchor="middle" style="fill:#2a9d8f">input (argument)</text>
+    <text class="hand" x="705" y="214" font-size="18" text-anchor="middle" style="fill:#e4572e">output (return value)</text>
+
+    <!-- machine -->
+    <rect x="330" y="108" width="240" height="124" rx="10" fill="#fffdf6" stroke="#2b2b2b" stroke-width="3">
+      <animate attributeName="fill" values="#fffdf6;#fffdf6;#f4c542;#fffdf6;#fffdf6" keyTimes="0;0.34;0.45;0.6;1" dur="6s" repeatCount="indefinite"/>
+    </rect>
+    <text class="code" x="450" y="156" font-size="22" text-anchor="middle">def square(x):</text>
+    <text class="code" x="450" y="194" font-size="22" text-anchor="middle">    return x * x</text>
+
+    <!-- input token -->
+    <g opacity="1">
+      <animate attributeName="opacity" values="1;1;0;0" keyTimes="0;0.34;0.4;1" dur="6s" repeatCount="indefinite"/>
+      <animateTransform attributeName="transform" type="translate" values="0 0;230 0;230 0" keyTimes="0;0.34;1" dur="6s" repeatCount="indefinite"/>
+      <circle cx="96" cy="170" r="26" fill="#2a9d8f" stroke="#2b2b2b" stroke-width="3"/>
+      <text class="hand" x="96" y="180" font-size="28" text-anchor="middle" style="fill:#fffdf6">4</text>
+    </g>
+
+    <!-- output token -->
+    <g opacity="0">
+      <animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.5;0.56;0.94;1" dur="6s" repeatCount="indefinite"/>
+      <animateTransform attributeName="transform" type="translate" values="0 0;0 0;220 0;220 0" keyTimes="0;0.5;0.9;1" dur="6s" repeatCount="indefinite"/>
+      <circle cx="604" cy="170" r="28" fill="#e4572e" stroke="#2b2b2b" stroke-width="3"/>
+      <text class="hand" x="604" y="180" font-size="26" text-anchor="middle" style="fill:#fffdf6">16</text>
+    </g>
+
+    <!-- the call -->
+    <text class="code" x="450" y="276" font-size="24" text-anchor="middle">square(4)
+      <animate attributeName="opacity" values="1" dur="6s" repeatCount="indefinite"/></text>
+    <text class="code" x="568" y="276" font-size="24" opacity="0" style="fill:#e4572e">gives 16
+      <animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.55;0.6;0.94;1" dur="6s" repeatCount="indefinite"/></text>
+  </g>
+</svg>

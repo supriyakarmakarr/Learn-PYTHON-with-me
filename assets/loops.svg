@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 320" width="900" height="320" role="img" aria-label="A for loop hopping over the numbers 0 to 4 and printing each">
+  <defs>
+    <filter id="wobble" x="-5%" y="-5%" width="110%" height="110%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.025" numOctaves="2" seed="31" result="n"/>
+      <feDisplacementMap in="SourceGraphic" in2="n" scale="3"/>
+    </filter>
+  </defs>
+  <style>
+    .hand { font-family: "Segoe Print", "Bradley Hand", "Comic Sans MS", "Chalkboard SE", cursive; fill: #2b2b2b; }
+    .code { font-family: "Courier New", Consolas, monospace; fill: #2b2b2b; }
+    .stone { fill: #fffdf6; stroke: #2b2b2b; stroke-width: 3; }
+  </style>
+
+  <rect width="900" height="320" fill="#f6f1e4"/>
+  <rect x="8" y="8" width="884" height="304" rx="10" fill="none" stroke="#2b2b2b" stroke-width="2.5" filter="url(#wobble)"/>
+
+  <g filter="url(#wobble)">
+    <text class="hand" x="40" y="54" font-size="30" font-weight="700">A for loop hops over each value</text>
+    <path d="M40 66 C 170 60, 320 72, 470 64" stroke="#f4c542" stroke-width="8" fill="none" stroke-linecap="round" opacity="0.9"/>
+
+    <text class="code" x="40" y="108" font-size="24">for i in range(5):</text>
+    <text class="code" x="76" y="138" font-size="24">print(i)</text>
+
+    <!-- stones -->
+    <rect class="stone" x="60" y="206" width="80" height="64" rx="10"/>
+    <rect class="stone" x="180" y="206" width="80" height="64" rx="10"/>
+    <rect class="stone" x="300" y="206" width="80" height="64" rx="10"/>
+    <rect class="stone" x="420" y="206" width="80" height="64" rx="10"/>
+    <rect class="stone" x="540" y="206" width="80" height="64" rx="10"/>
+    <g class="hand" font-size="32" text-anchor="middle">
+      <text x="100" y="250">0</text>
+      <text x="220" y="250">1</text>
+      <text x="340" y="250">2</text>
+      <text x="460" y="250">3</text>
+      <text x="580" y="250">4</text>
+    </g>
+
+    <!-- hopper -->
+    <g>
+      <animateTransform attributeName="transform" type="translate" dur="6s" repeatCount="indefinite" calcMode="discrete"
+        values="0 0; 120 0; 240 0; 360 0; 480 0; 480 0" keyTimes="0; 0.2; 0.4; 0.6; 0.8; 0.95"/>
+      <path d="M100 168 L100 196 M88 184 L100 198 L112 184" stroke="#e4572e" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+      <text class="code" x="100" y="161" font-size="20" text-anchor="middle" style="fill:#e4572e" opacity="0">i = 0
+        <animate attributeName="opacity" values="1;0;0;0;0" keyTimes="0;0.2;0.4;0.6;0.8" dur="6s" repeatCount="indefinite" calcMode="discrete"/></text>
+      <text class="code" x="100" y="161" font-size="20" text-anchor="middle" style="fill:#e4572e" opacity="0">i = 1
+        <animate attributeName="opacity" values="0;1;0;0;0" keyTimes="0;0.2;0.4;0.6;0.8" dur="6s" repeatCount="indefinite" calcMode="discrete"/></text>
+      <text class="code" x="100" y="161" font-size="20" text-anchor="middle" style="fill:#e4572e" opacity="0">i = 2
+        <animate attributeName="opacity" values="0;0;1;0;0" keyTimes="0;0.2;0.4;0.6;0.8" dur="6s" repeatCount="indefinite" calcMode="discrete"/></text>
+      <text class="code" x="100" y="161" font-size="20" text-anchor="middle" style="fill:#e4572e" opacity="0">i = 3
+        <animate attributeName="opacity" values="0;0;0;1;0" keyTimes="0;0.2;0.4;0.6;0.8" dur="6s" repeatCount="indefinite" calcMode="discrete"/></text>
+      <text class="code" x="100" y="161" font-size="20" text-anchor="middle" style="fill:#e4572e" opacity="0">i = 4
+        <animate attributeName="opacity" values="0;0;0;0;1" keyTimes="0;0.2;0.4;0.6;0.8" dur="6s" repeatCount="indefinite" calcMode="discrete"/></text>
+    </g>
+
+    <!-- output panel -->
+    <rect x="690" y="96" width="170" height="190" rx="8" fill="#fffdf6" stroke="#2b2b2b" stroke-width="2.5"/>
+    <text class="hand" x="775" y="124" font-size="18" text-anchor="middle" style="fill:#2a9d8f">output</text>
+    <g class="code" font-size="24" text-anchor="middle">
+      <text x="775" y="160" opacity="0">0<animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.05;0.95;1" dur="6s" repeatCount="indefinite" calcMode="discrete"/></text>
+      <text x="775" y="190" opacity="0">1<animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.25;0.95;1" dur="6s" repeatCount="indefinite" calcMode="discrete"/></text>
+      <text x="775" y="220" opacity="0">2<animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.45;0.95;1" dur="6s" repeatCount="indefinite" calcMode="discrete"/></text>
+      <text x="775" y="250" opacity="0">3<animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.65;0.95;1" dur="6s" repeatCount="indefinite" calcMode="discrete"/></text>
+      <text x="775" y="280" opacity="0">4<animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.85;0.95;1" dur="6s" repeatCount="indefinite" calcMode="discrete"/></text>
+    </g>
+  </g>
+</svg>

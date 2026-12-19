@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 310" width="900" height="310" role="img" aria-label="Variables shown as labelled boxes holding values">
+  <defs>
+    <filter id="wobble" x="-5%" y="-5%" width="110%" height="110%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.025" numOctaves="2" seed="21" result="n"/>
+      <feDisplacementMap in="SourceGraphic" in2="n" scale="3"/>
+    </filter>
+  </defs>
+  <style>
+    .hand { font-family: "Segoe Print", "Bradley Hand", "Comic Sans MS", "Chalkboard SE", cursive; fill: #2b2b2b; }
+    .code { font-family: "Courier New", Consolas, monospace; fill: #2b2b2b; }
+    .box { fill: #fffdf6; stroke: #2b2b2b; stroke-width: 3; }
+  </style>
+
+  <rect width="900" height="310" fill="#f6f1e4"/>
+  <rect x="8" y="8" width="884" height="294" rx="10" fill="none" stroke="#2b2b2b" stroke-width="2.5" filter="url(#wobble)"/>
+
+  <g filter="url(#wobble)">
+    <text class="hand" x="40" y="56" font-size="30" font-weight="700">Variables are labelled boxes</text>
+    <path d="M40 68 C 150 62, 280 74, 420 66" stroke="#f4c542" stroke-width="8" fill="none" stroke-linecap="round" opacity="0.9"/>
+
+    <!-- box 1: age, changes value -->
+    <text class="code" x="135" y="112" font-size="24" text-anchor="middle" style="fill:#e4572e">age</text>
+    <rect class="box" x="60" y="124" width="150" height="86" rx="8"/>
+    <text class="hand" x="135" y="180" font-size="38" text-anchor="middle">18
+      <animate attributeName="opacity" values="1;0" keyTimes="0;0.5" dur="4s" repeatCount="indefinite" calcMode="discrete"/>
+    </text>
+    <text class="hand" x="135" y="180" font-size="38" text-anchor="middle" opacity="0">19
+      <animate attributeName="opacity" values="0;1" keyTimes="0;0.5" dur="4s" repeatCount="indefinite" calcMode="discrete"/>
+    </text>
+    <text class="hand" x="135" y="236" font-size="18" text-anchor="middle" style="fill:#2a9d8f">int</text>
+    <text class="code" x="135" y="272" font-size="18" text-anchor="middle">age = 18
+      <animate attributeName="opacity" values="1;0" keyTimes="0;0.5" dur="4s" repeatCount="indefinite" calcMode="discrete"/>
+    </text>
+    <text class="code" x="135" y="272" font-size="18" text-anchor="middle" opacity="0">age = 19
+      <animate attributeName="opacity" values="0;1" keyTimes="0;0.5" dur="4s" repeatCount="indefinite" calcMode="discrete"/>
+    </text>
+
+    <!-- box 2 -->
+    <text class="code" x="345" y="112" font-size="24" text-anchor="middle" style="fill:#e4572e">name</text>
+    <rect class="box" x="270" y="124" width="150" height="86" rx="8"/>
+    <text class="hand" x="345" y="180" font-size="34" text-anchor="middle">"Sam"</text>
+    <text class="hand" x="345" y="236" font-size="18" text-anchor="middle" style="fill:#2a9d8f">str</text>
+    <text class="code" x="345" y="272" font-size="18" text-anchor="middle">name = "Sam"</text>
+
+    <!-- box 3 -->
+    <text class="code" x="555" y="112" font-size="24" text-anchor="middle" style="fill:#e4572e">pi</text>
+    <rect class="box" x="480" y="124" width="150" height="86" rx="8"/>
+    <text class="hand" x="555" y="180" font-size="36" text-anchor="middle">3.14</text>
+    <text class="hand" x="555" y="236" font-size="18" text-anchor="middle" style="fill:#2a9d8f">float</text>
+    <text class="code" x="555" y="272" font-size="18" text-anchor="middle">pi = 3.14</text>
+
+    <!-- box 4 -->
+    <text class="code" x="765" y="112" font-size="24" text-anchor="middle" style="fill:#e4572e">is_ok</text>
+    <rect class="box" x="690" y="124" width="150" height="86" rx="8"/>
+    <text class="hand" x="765" y="180" font-size="34" text-anchor="middle">True</text>
+    <text class="hand" x="765" y="236" font-size="18" text-anchor="middle" style="fill:#2a9d8f">bool</text>
+    <text class="code" x="765" y="272" font-size="18" text-anchor="middle">is_ok = True</text>
+  </g>
+</svg>

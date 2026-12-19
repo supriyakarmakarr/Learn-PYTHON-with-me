@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 440" width="900" height="440" role="img" aria-label="Roadmap from zero to pro in six stops">
+  <defs>
+    <filter id="wobble" x="-5%" y="-5%" width="110%" height="110%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.025" numOctaves="2" seed="9" result="n"/>
+      <feDisplacementMap in="SourceGraphic" in2="n" scale="3"/>
+    </filter>
+  </defs>
+  <style>
+    .hand { font-family: "Segoe Print", "Bradley Hand", "Comic Sans MS", "Chalkboard SE", cursive; fill: #2b2b2b; }
+    .stop { fill: #f6f1e4; stroke: #2b2b2b; stroke-width: 3; }
+  </style>
+
+  <rect width="900" height="440" fill="#f6f1e4"/>
+  <rect x="8" y="8" width="884" height="424" rx="10" fill="none" stroke="#2b2b2b" stroke-width="2.5" filter="url(#wobble)"/>
+
+  <g filter="url(#wobble)">
+    <text class="hand" x="40" y="64" font-size="32" font-weight="700">The road from 0 to pro</text>
+    <path d="M40 78 C 150 72, 260 84, 380 74" stroke="#f4c542" stroke-width="8" fill="none" stroke-linecap="round" opacity="0.9"/>
+
+    <path id="trail" d="M80 350 C 140 350, 160 200, 220 200 S 300 340, 360 340 S 440 200, 500 200 S 580 340, 640 340 S 740 180, 800 180" fill="none" stroke="#2b2b2b" stroke-width="3" stroke-linecap="round" stroke-dasharray="2 12"/>
+
+    <!-- stop 1 -->
+    <g opacity="0"><animate attributeName="opacity" from="0" to="1" begin="0.2s" dur="0.4s" fill="freeze"/>
+      <circle class="stop" cx="80" cy="350" r="22"/><text class="hand" x="80" y="358" font-size="22" text-anchor="middle">1</text>
+      <text class="hand" x="80" y="400" font-size="20" text-anchor="middle">Basics</text>
+      <text class="hand" x="80" y="422" font-size="14" text-anchor="middle" style="fill:#2a9d8f">variables, loops</text>
+    </g>
+    <!-- stop 2 -->
+    <g opacity="0"><animate attributeName="opacity" from="0" to="1" begin="0.7s" dur="0.4s" fill="freeze"/>
+      <circle class="stop" cx="220" cy="200" r="22"/><text class="hand" x="220" y="208" font-size="22" text-anchor="middle">2</text>
+      <text class="hand" x="220" y="148" font-size="20" text-anchor="middle">Data structures</text>
+      <text class="hand" x="220" y="168" font-size="14" text-anchor="middle" style="fill:#2a9d8f">lists, dicts, sets</text>
+    </g>
+    <!-- stop 3 -->
+    <g opacity="0"><animate attributeName="opacity" from="0" to="1" begin="1.2s" dur="0.4s" fill="freeze"/>
+      <circle class="stop" cx="360" cy="340" r="22"/><text class="hand" x="360" y="348" font-size="22" text-anchor="middle">3</text>
+      <text class="hand" x="360" y="390" font-size="20" text-anchor="middle">Functions</text>
+      <text class="hand" x="360" y="412" font-size="14" text-anchor="middle" style="fill:#2a9d8f">def, return, scope</text>
+    </g>
+    <!-- stop 4 -->
+    <g opacity="0"><animate attributeName="opacity" from="0" to="1" begin="1.7s" dur="0.4s" fill="freeze"/>
+      <circle class="stop" cx="500" cy="200" r="22"/><text class="hand" x="500" y="208" font-size="22" text-anchor="middle">4</text>
+      <text class="hand" x="500" y="148" font-size="20" text-anchor="middle">OOP</text>
+      <text class="hand" x="500" y="168" font-size="14" text-anchor="middle" style="fill:#2a9d8f">classes, objects</text>
+    </g>
+    <!-- stop 5 -->
+    <g opacity="0"><animate attributeName="opacity" from="0" to="1" begin="2.2s" dur="0.4s" fill="freeze"/>
+      <circle class="stop" cx="640" cy="340" r="22"/><text class="hand" x="640" y="348" font-size="22" text-anchor="middle">5</text>
+      <text class="hand" x="640" y="390" font-size="20" text-anchor="middle">Libraries</text>
+      <text class="hand" x="640" y="412" font-size="14" text-anchor="middle" style="fill:#2a9d8f">files, numpy, pandas</text>
+    </g>
+    <!-- stop 6 -->
+    <g opacity="0"><animate attributeName="opacity" from="0" to="1" begin="2.7s" dur="0.4s" fill="freeze"/>
+      <circle cx="800" cy="180" r="28" fill="#f4c542" stroke="#2b2b2b" stroke-width="3"/><text class="hand" x="800" y="189" font-size="26" text-anchor="middle">6</text>
+      <text class="hand" x="800" y="128" font-size="20" text-anchor="middle">Projects</text>
+      <text class="hand" x="800" y="148" font-size="14" text-anchor="middle" style="fill:#e4572e">then pro level</text>
+    </g>
+
+    <!-- you are here -->
+    <circle r="10" fill="#e4572e">
+      <animateMotion dur="12s" repeatCount="indefinite" begin="3s"><mpath href="#trail"/></animateMotion>
+    </circle>
+  </g>
+</svg>
